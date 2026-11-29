@@ -196,16 +196,16 @@ Status names the test that guards a row (file, class and test name, as `pytest` 
 To depend on a release from another project, pin its tag:
 
 ```bash
-pip install "careful-memory @ git+https://github.com/dermot-r-cochran/careful-memory@v0.1.0"
+pip install "careful-memory @ git+https://github.com/dermot-r-cochran/careful-memory@v0.1.1"
 ```
 
 or, in that project's `pyproject.toml`:
 
 ```toml
-dependencies = ["careful-memory @ git+https://github.com/dermot-r-cochran/careful-memory@v0.1.0"]
+dependencies = ["careful-memory @ git+https://github.com/dermot-r-cochran/careful-memory@v0.1.1"]
 ```
 
-`v0.1.0` is the first release tag, made on 18 November 2026. To pin a commit between releases, put its SHA in place of `v0.1.0`.
+`v0.1.1` is the current release tag, made on 29 November 2026; it adds the `report_evidence` fix that refuses a non-boolean `supports` (PR #33). `v0.1.0`, the first, was made on 18 November 2026. To pin a commit between releases, put its SHA in place of the tag.
 
 ### Using it
 
